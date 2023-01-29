@@ -1,6 +1,6 @@
 Welcome to the mycart wiki!
 
-## **User Story :**
+## **User Stories :**
 
 * As a shopper, I want to be able to browse through a variety of products and categories so that I can easily find what I am looking for.
 
