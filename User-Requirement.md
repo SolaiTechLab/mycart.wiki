@@ -22,3 +22,25 @@ Welcome to the mycart wiki!
 
 * As a buyer, I want to be able to easily return or exchange products if needed so that I can have a positive shopping experience.
 
+
+## **Entities :**
+
+shopper - user 
+
+product
+
+category
+
+cart
+
+order 
+
+shipment
+
+bill
+
+admin - user 
+
+review 
+
+ratings 
